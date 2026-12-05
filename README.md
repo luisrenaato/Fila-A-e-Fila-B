@@ -29,8 +29,8 @@ Situação atual, com transparência: as duas classes estão **vazias** — são
 
 | Tecnologia | Uso |
 |---|---|
-| Java | Linguagem do exercício |
-| IntelliJ IDEA | Ambiente em que o projeto foi criado |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="18"> Java | Linguagem do exercício |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="18"> IntelliJ IDEA | Ambiente em que o projeto foi criado |
 
 
 ---
