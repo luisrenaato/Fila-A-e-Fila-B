@@ -2,7 +2,9 @@
 
 Projeto Java criado no IntelliJ IDEA para o exercício de estruturas de dados sobre filas (Fila A e Fila B).
 
-![Java](https://img.shields.io/badge/Java--ED8B00?style=flat&logo=openjdk&logoColor=white) ![status](https://img.shields.io/badge/status-esqueleto inicial-yellow?style=flat)
+<a href="https://dev.java"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="30" alt="Java"></a>
+
+![status](https://img.shields.io/badge/status-esqueleto inicial-yellow?style=flat)
 
 ## 📋 Sobre
 
